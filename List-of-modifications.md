@@ -11,6 +11,12 @@ The skill Transformation Mastery comes with a collection journal in your charact
 
 This modification ensures Collect Mode will always be enabled.
 
+**[AutoSetMTU.js](/cursey/kanan/blob/master/scripts/AutoSetMTU.js)** created by [@cursey](https://github.com/cursey) and [@Aahzmandius](https://github.com/Aahzmandius)
+
+MTU, short for maximum transmission unit, is the cap of how big a packet can be sent through the internet. The bigger the packet, the longer it takes to send, and as the opposite would imply, a shorter packet would send quicker. Since Mabinogi doesn't make use of big packets, having the MTU set on high (1500 by the default) would be considered a waste. 
+
+This modification reduces the MTU value (386, as low as we can go) used by Mabinogi. The packets will much shorter, take shorter time to send to the server, and as a result reduce latency ("lag") between the client and server.
+
 **[BitmapFont.js](/cursey/kanan/blob/master/scripts/BitmapFont.js)** created by [@Blade3575](https://github.com/Blade3575)
 
 <img align="right" src="http://i.imgur.com/03eFcFg.png">
@@ -74,7 +80,7 @@ This file is not a modification, but a script that is prepended to every script 
 
 John Nagle, once created an algorithm named Nagle's algorithm that improves the efficiency of TCP/IP by combining packets and sending them at once as opposed to one by one in order to reduce wasted transmits. However, when it comes to online gaming, this algorithm will hit negatively, packets will take longer to send, and as a result, the user will experience slower gameplay functionality, most commonly known by players as "lag".
 
-This modification disabled Nagle's algorithm for Mabinogi alone, and as such will reduce lag if it was not already disabled.
+This modification disables Nagle's algorithm for Mabinogi, and as such will reduce latency ("lag") if it was not already disabled.
 
 _**[DisableScreenFlash.js](/cursey/kanan/blob/master/scripts/DisableScreenFlash.js)**_ created by Step29
 
