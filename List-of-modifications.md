@@ -142,7 +142,7 @@ This file is not a modification, but a script that is will bypass that error mes
 
 Take note you will still need another method to launch the client as Mabinogi's launcher still checks if client.exe is running, few of these methods include:
 * `kanan auto start.bat`, provided with kanan. This requires modifying the contents of `directory.txt` with the installed path of Mabinogi.
-* Modified `client.exe` shortcut. Right click `client.exe` in the Mabinogi directory, send shortcut to desktop and add `code:1622 ver:143 logip:208.85.109.35 logport:11000 chatip:208.85.109.37 chatport:8002 setting:"file://data/features.xml=Regular, USA"` at the end of the line of the target line.
+* Modified `client.exe` shortcut. Right click `client.exe` in the Mabinogi directory, send shortcut to desktop and add `code:1622 ver:143 logip:208.85.109.35 logport:11000 chatip:208.85.109.37 chatport:8002 setting:"file://data/features.xml=Regular, USA"` at the end of the "Target" line.
 * `MabiDirectLaunch.exe`, provided with UOTiara.
 * Modified `Mabinogi.exe`, can be found online through Google (scan beforehand and proceed with caution).
 
