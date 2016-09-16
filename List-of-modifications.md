@@ -51,6 +51,18 @@ Players who participate in a mafia party minigame become unavailable for chattin
 
 This modification allows you to open a conversation window with them regardless if they are in a minigame.
 
+#### [ColorAltText.js](/cursey/kanan/blob/master/scripts/ColorAltText.js) <br/>Created by [@cursey](https://github.com/cursey)
+
+<img align="right" src="http://i.imgur.com/FGNjk38.png">
+<img align="right" src="http://i.imgur.com/jMeYeRz.png">
+While holding down ALT, other entities are represented with the color of dark blue. This color is visibly hard to see in dark areas of the game.
+
+This modification overrides that color with a bright shade of white (#FFFFFF).
+
+#### [Defaults.js](/cursey/kanan/blob/master/scripts/Defaults.js) <br/>Created by [@cursey](https://github.com/cursey)
+
+This file is not a modification, but a script that is prepended to every script ran by kanan. It is a requirement to launch scripts and as such should not be disabled.
+
 #### [devCATEffects.js](/cursey/kanan/blob/master/scripts/devCATEffects.js) <br/>Created by [@Rydian](https://github.com/Rydian)
 
 <img align="right" src="http://i.imgur.com/agJRqJC.png">
@@ -63,18 +75,6 @@ These are the known features while assuming the devCAT status:
 * The talent window will display talent debug information, including total experience in each talent, current talent title, and current grandmaster talent.
 * Removal of anti-spam measures while chatting, similar to what `ChatAllowSameMsg.js` and `ChatNoRateLimit.js` does.
 * Homestead renaming feature becomes available on the homestead window (Not available through normal gameplay means, please proceed with caution).
-
-#### [ColorAltText.js](/cursey/kanan/blob/master/scripts/ColorAltText.js) <br/>Created by [@cursey](https://github.com/cursey)
-
-<img align="right" src="http://i.imgur.com/FGNjk38.png">
-<img align="right" src="http://i.imgur.com/jMeYeRz.png">
-While holding down ALT, other entities are represented with the color of dark blue. This color is visibly hard to see in dark areas of the game.
-
-This modification overrides that color with a bright shade of white (#FFFFFF).
-
-#### [Defaults.js](/cursey/kanan/blob/master/scripts/Defaults.js) <br/>Created by [@cursey](https://github.com/cursey)
-
-This file is not a modification, but a script that is prepended to every script ran by kanan. It is a requirement to launch scripts and as such should not be disabled.
 
 #### [DisableNagle.js](/cursey/kanan/blob/master/scripts/DisableNagle.js) <br/>Created by [@cursey](https://github.com/cursey)
 
@@ -93,7 +93,7 @@ While loading or executing the following skills, a white screen flash will occur
 
 This modification will disable that screen flash from occurring.
 
-#### [DllLoader.js](/cursey/kanan/blob/master/scripts/DllLoader.js) <br/>Created by [@cursey](https://github.com/cursey)
+#### [DLLLoader.js](/cursey/kanan/blob/master/scripts/DLLLoader.js) <br/>Created by [@cursey](https://github.com/cursey)
 
 This file is not a modification, but a script that provides the injection of a .DLL file onto the Mabinogi client.exe. You can use this script to load other utilities that use the .DLL extension.
 
@@ -142,6 +142,7 @@ This file is not a modification, but a script that is will bypass that error mes
 
 Take note you will still need another method to launch the client as Mabinogi's launcher still checks if client.exe is running, few of these methods include:
 * `kanan auto start.bat`, provided with kanan. This requires modifying the contents of `directory.txt` with the installed path of Mabinogi.
+* Modified `client.exe` shortcut. Right click `client.exe` in the Mabinogi directory, send shortcut to desktop and add `code:1622 ver:143 logip:208.85.109.35 logport:11000 chatip:208.85.109.37 chatport:8002 setting:"file://data/features.xml=Regular, USA"` at the end of the line of the target line.
 * `MabiDirectLaunch.exe`, provided with UOTiara.
 * Modified `Mabinogi.exe`, can be found online through Google (scan beforehand and proceed with caution).
 
@@ -153,15 +154,9 @@ This modification reduces the FOV to 120 and as a result increases the observabl
 
 #### [FarAltText.js](/cursey/kanan/blob/master/scripts/FarAltText.js) <br/>Created by [@cursey](https://github.com/cursey)
 
-While holding down ALT, entities surrounding the player character will appear with their given name and HP bar (and HP value, if you have `DevCatEffects.js` enabled), but only up to the range of 3000. To add perspective, the range of vision is 5000 to 15000 depending on configuration.
+While holding down ALT, entities surrounding the player character will appear with their given name and HP bar (and HP value, if you have `devCATEffects.js` enabled), but only up to the range of 3000. To add perspective, the range of vision is 5000 to 15000 depending on configuration.
 
 This modification removes the limit of 3000, and instead loads any visible entity's information regardless of their distance from the player.
-
-#### [PersistentHideInterface.js](/cursey/kanan/blob/master/scripts/PersistentHideInterface.js) <br/>Created by [@Rydian](https://github.com/Rydian)
-
-While in hiding the interface (Default key: /), using Fighter-related skills will unintentionally trigger the user interface to reveal itself again. This might cause inconvenience while video recording and fighting at the same time.
-
-This modification disables this user interface trigger from happening. 
 
 #### [FreeIndoorCamera.js](/cursey/kanan/blob/master/scripts/FreeIndoorCamera.js) <br/>Created by Step29
 
@@ -216,3 +211,11 @@ Similar in reasoning to HideMainTitle.js, only that instead it disables the grap
 By default, players may place any skill or action onto the hotkey bar, and should they want, they may hotkey potions as well.
 
 This modification takes a step forward and allows not just potions to be placed in the hotkey bar, but any sort of item with a "Use" option. As a result, you will be able to hotkey Wings of a Goddess, Holy Water of Lymilark, or even regular Phoenix Feather and Party Phoenix Feather in two different hotkeys.
+
+...
+
+#### [PersistentHideInterface.js](/cursey/kanan/blob/master/scripts/PersistentHideInterface.js) <br/>Created by [@Rydian](https://github.com/Rydian)
+
+While in hiding the interface (Default key: /), using Fighter-related skills will unintentionally trigger the user interface to reveal itself again. This might cause inconvenience while video recording and fighting at the same time.
+
+This modification disables this user interface trigger from happening. 
