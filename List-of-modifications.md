@@ -22,7 +22,7 @@ This modification reduces the MTU value (386, as low as we can go) used by Mabin
 <img align="right" src="http://i.imgur.com/03eFcFg.png">
 Originally in foreign versions of Mabinogi throughout 2003 to 2011, bitmap font was used to render text on the Mabinogi client. It never made it to the North America service of the game with the exception of modding. This was disabled during the Grandmaster update (Generation 16) with a user interface renewal update. 
 
-This modification enables bitmap font, and overrides every text into it.
+This modification enables bitmap font, resizing every text in-game to about 8px font size.
 
 #### [BorderlessWindowedMode.js](/cursey/kanan/blob/master/scripts/BorderlessWindowedMode.js) <br/>Created by [@cursey](https://github.com/cursey) & improved by [@Warsen](https://github.com/Warsen)
 
@@ -206,13 +206,111 @@ _Disabled by default:_ Unnecessary for common machines, provides more nuisance t
 
 Similar in reasoning to HideMainTitle.js, only that instead it disables the graphical icons on the right side of a player's name known as secondary titles.
 
-#### [HotkeyAnyItem.js](/cursey/kanan/blob/master/scripts/HotkeyAnyItem.js) <br/>Created by Unknown
+#### [HotkeyAnyItem.js](/cursey/kanan/blob/master/scripts/HotkeyAnyItem.js) <br/>Created by ???
 
 By default, players may place any skill or action onto the hotkey bar, and should they want, they may hotkey potions as well.
 
 This modification takes a step forward and allows not just potions to be placed in the hotkey bar, but any sort of item with a "Use" option. As a result, you will be able to hotkey Wings of a Goddess, Holy Water of Lymilark, or even regular Phoenix Feather and Party Phoenix Feather in two different hotkeys.
 
-...
+#### [IgnoreTranslucency.js](/cursey/kanan/blob/master/scripts/IgnoreTranslucency.js) <br/>Created by [@Rydian](https://github.com/Rydian)
+
+As you control and move the camera around, colliding the camera with objects such as walls and trees will cause those objects to become translucent. 
+
+This modification disables that collision translucency, objects will now always render. 
+
+#### _[LargerTTFontResize.js](/cursey/kanan/blob/master/scripts/LargerTTFontResize.js)_ <br/>Created by ???
+
+This modification increases the default font's size to about 14px. Note that this modification adjusts the default font, therefore it will not have any effect if `BitmapFont.js` is enabled.
+
+_Disabled by default:_ Since by default `BitmapFont.js` is turned on, there is no need to have it enabled.
+
+#### [LogOutInConversation.js](/cursey/kanan/blob/master/scripts/LogOutInConversation.js) <br/>Created by [@Rydian](https://github.com/Rydian)
+
+You are not allowed to log out while in a conversation with an NPC through normal means. Instead, you will receive the error message "You cannot log off while in conversation with an NPC.".
+
+This modification bypasses that error message, and allows you to log out successfully.
+
+#### [MiniTitleMenu.js](/cursey/kanan/blob/master/scripts/MiniTitleMenu.js) <br/>Created by Step29
+
+The title selection menu inside the character window can be a bit considered very unorganized if you haven't attempted to collect all the titles in Mabinogi. Instead, you will be greeted with a large amount of unknown titles (???) in between of your achieved titles.
+
+This modification removes those unknown titles, resulting in a minimalist title menu.
+
+#### [MinuteClock.js](/cursey/kanan/blob/master/scripts/MinuteClock.js) <br/>Created by [@cursey](https://github.com/cursey)
+
+Time in Erinn flows by every second, and although time is still ticking, the clock will update every 10 minutes in Erinn time, hiding away the 1 to 9 minute movements. 
+
+This modification updates the clock to update on a 1 minute Erinn time basis, allowing you to see time as accurately as possible.
+
+#### [MoveToSameChannel.js](/cursey/kanan/blob/master/scripts/MoveToSameChannel.js) <br/>Created by [@cursey](https://github.com/cursey)
+
+You are not allowed to move channels to the same one you currently are on. Instead you will be greeted by the "Currently logged channel." error message.
+
+This modification bypasses that error and will allow you to change to the same channel you're currently logged into.
+
+#### [MuteCommerceImp.js](/cursey/kanan/blob/master/scripts/MuteCommerceImp.js) <br/>Created by Step29
+
+During commerce, you will encounter a small trade imp assisting you on your way, giving you advice, telling you jokes and even warn you about incoming bandits. To some, it's a blessing, to others, it's nuisance.
+
+This modification will mute the trade imp from chit-chating with you, and will only notify you if bandits are nearby.
+
+#### [NPCFastText.js](/cursey/kanan/blob/master/scripts/NPCFastText.js) <br/>Created by Step29
+
+While holding a conversation with NPCs, their dialogue text will appear letter by letter slowly to provide an immersive feeling.
+
+This modification will speed up the dialogue text to instant speed.
+
+#### [NoChannelMoveDenial.js](/cursey/kanan/blob/master/scripts/NoChannelMoveDenial.js) <br/>Created by [@cursey](https://github.com/cursey)
+
+Attempting to change channels while holding a conversation with an NPC will trigger the "You cannot switch to another channel while in conversation with an NPC." error message.
+
+This modification will bypass that error and allow you to change channel while talking to NPCs.
+
+#### [NoChannelMoveDescription.js](/cursey/kanan/blob/master/scripts/NoChannelMoveDescription.js) <br/>Created by [@cursey](https://github.com/cursey)
+
+During the process of changing channels, you will encounter a warning popup "Moving to another channel incurs same penalties as re-login." explaining you what could result in changing channels. To players who are already familiar with that warning it could be considered redundant, as their objective was to change channel quickly.
+
+This modification skips that warning notification, and and the only thing you will see when you select "Change Channel" is the channel selection screen.
+
+#### [NoLogoutPenaltyMsg.js](/cursey/kanan/blob/master/scripts/NoLogoutPenaltyMsg.js) <br/>Created by [@cursey](https://github.com/cursey)
+
+Upon initiating combat or creating a dungeon, users will face a penalty of experience and gold loss depending on their current level. This error occurs while attempting to logout "If you exit now, you will lose 12911 EXP and 3131 Gold.".
+
+This modification skips this message.
+
+#### [NoPersonalShopCreationMsg.js](/cursey/kanan/blob/master/scripts/NoPersonalShopCreationMsg.js) <br/>Created by [@cursey](https://github.com/cursey)
+
+Upon the creation of a personal shop, the owner of the shop will receive the "A shop has been created. ... Beware that if you are more than 5 yards away, the shop will close." warning.
+
+This modification skips this message.
+
+#### [NoPlayerZoomTransparency.js](/cursey/kanan/blob/master/scripts/NoPlayerZoomTransparency.js) <br/>Created by Step29
+
+Similar to `IgnoreTranslucency.js`, by colliding the camera with another entity such as a player or an NPC,  entities will begin to become semi-transparent. This can be inconvenient for some, it makes taking zoomed in screenshots very difficult.
+
+This modification removes the transparency during collision, allowing you to look at entities without them fading out.
+
+#### [NoSkillRankUpWindow.js](/cursey/kanan/blob/master/scripts/NoSkillRankUpWindow.js) <br/>Created by Step29
+
+Upon ranking up a skill, a white screen flash will occur, and a window will popup, "You have reached Rank 1 Sharp Mind!", congratulating you on ranking up the skill. This can be considered as redundant for some.
+
+This modification stops the rank up popup from occurring.
+
+#### [OneClickRevive.js](/cursey/kanan/blob/master/scripts/OneClickRevive.js) <br/>Created by Step29
+
+Upon dying in Mabinogi, you are met with multiple choices of where you would like to revive at. Regardless of choice though, there will always be a confirmation asking you if you are sure regarding your selection. This can be considered inconvenient for those who wish to revive as soon as possible.
+
+This modification skips the confirmation menu while reviving, allowing you to revive with a single click.
+
+#### [PartyChatMarketFilter.js](/cursey/kanan/blob/master/scripts/PartyChatMarketFilter.js) <br/>Created by [@cursey](https://github.com/cursey)
+
+The Member Wanted party recruitment feature allows players to advertise their party with their objective for all across the channel they are on. Players tend to abuse this feature to advertise buying and selling messages instead, creating a market system out of it. As a result, players on channels with high popularity will receive constant party notifications regarding those market messages, while the real party recruitment messages get shoved away.
+
+This modification solves this problem by filtering out messages related to market advertisements. Every buying and selling messages including B>, S>, T>, and more, will be filtered away.
+
+#### [PatternScanSnapshot.js](/cursey/kanan/blob/master/scripts/PatternScanSnapshot.js) <br/>Created by [@cursey](https://github.com/cursey)
+
+This file is not a modification, but a script that will automatically disassemble locations of memory patterns used by each script. This is used for archiving and allows easier updating when a modification breaks.
 
 #### [PersistentHideInterface.js](/cursey/kanan/blob/master/scripts/PersistentHideInterface.js) <br/>Created by [@Rydian](https://github.com/Rydian)
 
