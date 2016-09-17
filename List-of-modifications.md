@@ -51,19 +51,7 @@ Players who participate in a mafia party minigame become unavailable for chattin
 
 This modification allows you to open a conversation window with them regardless if they are in a minigame.
 
-#### [ColorAltText.js](/cursey/kanan/blob/master/scripts/ColorAltText.js) <br/>Created by [@cursey](https://github.com/cursey)
-
-<img align="right" src="http://i.imgur.com/FGNjk38.png">
-<img align="right" src="http://i.imgur.com/jMeYeRz.png">
-While holding down ALT, other entities are represented with the color of dark blue. This color is visibly hard to see in dark areas of the game.
-
-This modification overrides that color with a bright shade of white (#FFFFFF).
-
-#### [Defaults.js](/cursey/kanan/blob/master/scripts/Defaults.js) <br/>Created by [@cursey](https://github.com/cursey)
-
-This file is not a modification, but a script that is prepended to every script ran by kanan. It is a requirement to launch scripts and as such should not be disabled.
-
-#### [devCATEffects.js](/cursey/kanan/blob/master/scripts/devCATEffects.js) <br/>Created by [@Rydian](https://github.com/Rydian)
+#### [ClientSideDevCat.js](/cursey/kanan/blob/master/scripts/ClientSideDevCat.js) <br/>Created by [@Rydian](https://github.com/Rydian)
 
 <img align="right" src="http://i.imgur.com/agJRqJC.png">
 Within the game files, there is special title called "devCAT" which only employees of devCAT (the development team behind Mabinogi) may attain. This title unlocks various features used by the employees for testing and moderation purposes. While some of these features are not available to be used (such as GM Panel) due to a server check on the account authority level, some client-sided features become enabled by just "pretending" to have the title equipped on our own client.
@@ -75,6 +63,18 @@ These are the known features while assuming the devCAT status:
 * The talent window will display talent debug information, including total experience in each talent, current talent title, and current grandmaster talent.
 * Removal of anti-spam measures while chatting, similar to what `ChatAllowSameMsg.js` and `ChatNoRateLimit.js` does.
 * Homestead renaming feature becomes available on the homestead window (Not available through normal gameplay means, please proceed with caution).
+
+#### [ColorAltText.js](/cursey/kanan/blob/master/scripts/ColorAltText.js) <br/>Created by [@cursey](https://github.com/cursey)
+
+<img align="right" src="http://i.imgur.com/FGNjk38.png">
+<img align="right" src="http://i.imgur.com/jMeYeRz.png">
+While holding down ALT, other entities are represented with the color of dark blue. This color is visibly hard to see in dark areas of the game.
+
+This modification overrides that color with a bright shade of white (#FFFFFF).
+
+#### [Defaults.js](/cursey/kanan/blob/master/scripts/Defaults.js) <br/>Created by [@cursey](https://github.com/cursey)
+
+This file is not a modification, but a script that is prepended to every script ran by kanan. It is a requirement to launch scripts and as such should not be disabled.
 
 #### [DisableNagle.js](/cursey/kanan/blob/master/scripts/DisableNagle.js) <br/>Created by [@cursey](https://github.com/cursey)
 
@@ -158,6 +158,12 @@ While holding down ALT, entities surrounding the player character will appear wi
 
 This modification removes the limit of 3000, and instead loads any visible entity's information regardless of their distance from the player.
 
+#### [FighterNoForce.js](/cursey/kanan/blob/master/scripts/FighterNoForce.js) <br/>Created by [@Rydian](https://github.com/Rydian)
+
+While in hiding the interface (Default key: /), using Fighter-related skills will unintentionally trigger the user interface to reveal itself again. This might cause inconvenience while video recording and fighting at the same time.
+
+This modification disables this user interface trigger from happening. 
+
 #### [FreeIndoorCamera.js](/cursey/kanan/blob/master/scripts/FreeIndoorCamera.js) <br/>Created by Step29
 
 While inside indoor locations such as Dunbarton's clothing store, or Tir Chornail's general shop, the camera will be angled in place and be locked at that position.
@@ -211,6 +217,12 @@ Similar in reasoning to HideMainTitle.js, only that instead it disables the grap
 By default, players may place any skill or action onto the hotkey bar, and should they want, they may hotkey potions as well.
 
 This modification takes a step forward and allows not just potions to be placed in the hotkey bar, but any sort of item with a "Use" option. As a result, you will be able to hotkey Wings of a Goddess, Holy Water of Lymilark, or even regular Phoenix Feather and Party Phoenix Feather in two different hotkeys.
+
+#### [IgnoreMaintainFrame.js](/cursey/kanan/blob/master/scripts/IgnoreMaintainFrame.js) <br/>Created by [@Rydian](https://github.com/Rydian)
+
+Mabinogi can run very poorly at times due to its outdated engine and lack of proper optimization, especially at raids. To remedy to this, devCAT implemented optimization settings under the Performance tab of the Options menu, specifically speaking, "minimize nearby characters". This option will replace other player characters with low-polygon dummies to increase FPS, but it will only do so if your FPS is dropping below the set value. Once your FPS surpasses the set value, characters will appear again, this creates an annoying cycle of constant smooth to slow gameplay.
+
+This modification modifies the set value to one that cannot be reached, so that nearby players will always be minimized regardless of FPS.
 
 #### [IgnoreTranslucency.js](/cursey/kanan/blob/master/scripts/IgnoreTranslucency.js) <br/>Created by [@Rydian](https://github.com/Rydian)
 
@@ -272,6 +284,12 @@ During the process of changing channels, you will encounter a warning popup "Mov
 
 This modification skips that warning notification, and and the only thing you will see when you select "Change Channel" is the channel selection screen.
 
+#### [NoFullscreenChange.js](/cursey/kanan/blob/master/scripts/NoFullscreenChange.js) <br/>Created by [@Rydian](https://github.com/Rydian)
+
+Players who run their client under windowed mode sometimes may unintentionally change to full-screen mode by pressing ALT + ENTER or by mis-clicking on the Mabinogi menu.
+
+This modification disables the functionality of that switch. You will not be able to go full-screen mode with this script.
+
 #### [NoLogoutPenaltyMsg.js](/cursey/kanan/blob/master/scripts/NoLogoutPenaltyMsg.js) <br/>Created by [@cursey](https://github.com/cursey)
 
 Upon initiating combat or creating a dungeon, users will face a penalty of experience and gold loss depending on their current level. This error occurs while attempting to logout "If you exit now, you will lose 12911 EXP and 3131 Gold.".
@@ -311,9 +329,3 @@ This modification solves this problem by filtering out messages related to marke
 #### [PatternScanSnapshot.js](/cursey/kanan/blob/master/scripts/PatternScanSnapshot.js) <br/>Created by [@cursey](https://github.com/cursey)
 
 This file is not a modification, but a script that will automatically disassemble locations of memory patterns used by each script. This is used for archiving and allows easier updating when a modification breaks.
-
-#### [PersistentHideInterface.js](/cursey/kanan/blob/master/scripts/PersistentHideInterface.js) <br/>Created by [@Rydian](https://github.com/Rydian)
-
-While in hiding the interface (Default key: /), using Fighter-related skills will unintentionally trigger the user interface to reveal itself again. This might cause inconvenience while video recording and fighting at the same time.
-
-This modification disables this user interface trigger from happening. 
