@@ -62,7 +62,7 @@ These are the known features while assuming the devCAT status:
 * Item tooltips will display their itemdb.xml identity code, and will also display their sharing status, on wether they can be traded, stored in the bank, etc.
 * The talent window will display talent debug information, including total experience in each talent, current talent title, and current grandmaster talent.
 * Removal of anti-spam measures while chatting, similar to what `ChatAllowSameMsg.js` and `ChatNoRateLimit.js` does.
-* Homestead renaming feature becomes available on the homestead window (Not available through normal gameplay means, please proceed with caution).
+* The Keyword tab in the character screen displays <a href="http://i.imgur.com/NI2CO4u.png">all keywords</a>, including the hidden story and quest progress ones.
 
 #### [ColorAltText.js](/cursey/kanan/blob/master/scripts/ColorAltText.js) <br/>Created by [@cursey](https://github.com/cursey)
 
