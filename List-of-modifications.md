@@ -226,9 +226,9 @@ This modification modifies the set value to one that cannot be reached, so that 
 
 #### [IgnoreTranslucency.js](/cursey/kanan/blob/master/scripts/IgnoreTranslucency.js) <br/>Created by [@Rydian](https://github.com/Rydian)
 
-As you control and move the camera around, colliding the camera with objects such as walls and trees will cause those objects to become translucent. 
+As you control and move the camera around, objects such as walls and trees will become translucent if the game thinks they're blocking the view of your character.
 
-This modification disables that collision translucency, objects will now always render. 
+This modification disables translucency for non-player objects, so they will now always render.  This also affects things like souls in Girgashiy raids.
 
 #### _[LargerTTFontResize.js](/cursey/kanan/blob/master/scripts/LargerTTFontResize.js)_ <br/>Created by ???
 
@@ -304,9 +304,9 @@ This modification skips this message.
 
 #### [NoPlayerZoomTransparency.js](/cursey/kanan/blob/master/scripts/NoPlayerZoomTransparency.js) <br/>Created by Step29
 
-Similar to `IgnoreTranslucency.js`, by colliding the camera with another entity such as a player or an NPC,  entities will begin to become semi-transparent. This can be inconvenient for some, it makes taking zoomed in screenshots very difficult.
+Similar to `IgnoreTranslucency.js`, when the game thinks that another entity such as a player or an NPC is blocking your view, the entities will become semi-transparent. This can be inconvenient for some, it makes taking zoomed in screenshots very difficult.
 
-This modification removes the transparency during collision, allowing you to look at entities without them fading out.
+This modification removes the transparency changes on players, allowing you to look at entities without them fading out.  It also makes translucent items (such as certain wings) opaque though.
 
 #### [NoSkillRankUpWindow.js](/cursey/kanan/blob/master/scripts/NoSkillRankUpWindow.js) <br/>Created by Step29
 
